@@ -14,7 +14,6 @@ https://github.com/user-attachments/assets/88c7d6f4-3563-4298-9144-6c3610c0a6cc
 
 
 
-<img width="1536" height="1024" alt="AI Social Media Automation Workflow" src="https://github.com/user-attachments/assets/9629c467-bd6b-488c-9552-e129f8579306" />
 
 
 An AI-powered social media content production workflow for **topic research, article and  video editing**. Designed to streamline repeatable creative tasks and prepare content assets for multiple social media platforms.
@@ -36,6 +35,7 @@ flowchart LR
 
 **Note:** Content ready for publishing is not the same as automatic posting; upload or scheduling integrations are not confirmed.
 
+<img width="1536" height="1024" alt="AI Social Media Automation Workflow" src="https://github.com/user-attachments/assets/9629c467-bd6b-488c-9552-e129f8579306" />
 ## Example Deliverables
 
 | Stage | Output |
