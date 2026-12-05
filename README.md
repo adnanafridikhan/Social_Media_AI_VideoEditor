@@ -1,5 +1,12 @@
 # AI Social Media  Video Editor Automation
 
+
+
+
+https://github.com/user-attachments/assets/bca710ed-2845-44ab-84c9-5c4a708f17af
+
+
+
 <img width="1536" height="1024" alt="AI Social Media Automation Workflow" src="https://github.com/user-attachments/assets/9629c467-bd6b-488c-9552-e129f8579306" />
 
 
